@@ -1,0 +1,34 @@
+// Generated file, DON'T EDIT IT
+package "xiaoyudragon60-byte/agentguard"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn format_decision(Decision) -> String
+
+pub fn validate_tool_call(String, Value) -> Decision
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub(all) enum Decision {
+  Allow
+  RequireApproval(String)
+  Deny(String)
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) enum Value {
+  Null
+  Bool(Bool)
+  Int(Int32)
+  Str(String)
+  Obj(Array[(String, Value)])
+}
+
+// Type aliases
+
+// Traits

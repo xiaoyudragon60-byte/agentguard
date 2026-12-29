@@ -1,0 +1,5 @@
+import {
+  "xiaoyudragon60-byte/agentguard" @lib,
+}
+
+pkgtype(kind: "executable")
